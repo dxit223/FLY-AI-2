@@ -1,0 +1,8 @@
+{
+  "name": "FLYAI",
+  "description": "An advanced autonomous research assistant powered by FLYAI 2 Pro. Deep search, parallel reconnaissance, and multi-step synthesis.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
